@@ -333,7 +333,7 @@
       subtitle: isEdit ? 'A alteração de área não recalcula cultivos ou manejos já lançados.' : 'Gleba física de referência para os cultivos.',
       body:
         '<form id="talhaoForm">' +
-          App.ui.field('Nome do talhão <span class="req">*</span>', '<input class="input" name="nome" required maxlength="80" placeholder="Ex.: Fundo Total" value="' + U.esc(talhao ? talhao.nome : '') + '">') +
+          App.ui.field('Nome do talhão <span class="req">*</span>', '<input class="input" name="nome" required maxlength="80" placeholder="Ex.: Frente casa" value="' + U.esc(talhao ? talhao.nome : '') + '">') +
           '<div class="grid-2">' +
             App.ui.field('Área total de referência (ha) <span class="req">*</span>', '<input class="input input-money" name="area" required inputmode="decimal" placeholder="0,00" value="' + (talhao ? U.fmt(talhao.area, 2) : '') + '">') +
             App.ui.field('Observações', '<input class="input" name="obs" placeholder="Solo, acesso, histórico…" value="' + U.esc(talhao ? talhao.obs : '') + '">') +
